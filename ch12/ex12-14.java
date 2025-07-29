@@ -1,0 +1,5 @@
+// 코드 12-14 메서드 이름에 전부 녹이는 예
+
+multiplyingTwoPositiveNumbersShouldReturnAPositiveNumber
+multiply_positiveAndNegative_returnsNegative
+divide_byZero_throwsException
